@@ -1,0 +1,41 @@
+# Виртуальное окружение
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.ipynb~
+.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Данные (опционально - если не хотите загружать датасет в репозиторий)
+# winequality-red.csv
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
